@@ -1,0 +1,17 @@
+# Godot
+.godot/
+*.translation
+export_presets.cfg
+/android/
+*.apk
+*.aab
+*.keystore
+
+# GdUnit4
+reports/
+addons/gdUnit4/GdUnitRunner.cfg
+.gdunit/
+
+# SO
+.DS_Store
+Thumbs.db
